@@ -1,0 +1,658 @@
+{
+ "seeds": 5,
+ "n_matches": 60,
+ "rows_per_dataset": 14400,
+ "model": "LightGBM, main.py model_2 params",
+ "python": "3.12.10",
+ "runs": [
+  {
+   "world": "noise",
+   "seed": 0,
+   "config": "honest (no leaks)",
+   "holdout_r2": -0.05001826280605748,
+   "cv_r2": -0.13134402829566408,
+   "oracle_r2": -0.0014011805516438436,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 1,
+   "config": "honest (no leaks)",
+   "holdout_r2": -0.052978555521228765,
+   "cv_r2": -0.10549014205246694,
+   "oracle_r2": -0.0007469810683014,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 2,
+   "config": "honest (no leaks)",
+   "holdout_r2": -0.05971289035865479,
+   "cv_r2": -0.13318222708228006,
+   "oracle_r2": -0.000703671806735473,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 3,
+   "config": "honest (no leaks)",
+   "holdout_r2": -0.058807507766421185,
+   "cv_r2": -0.08924676725294978,
+   "oracle_r2": -5.828611551184082e-05,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 4,
+   "config": "honest (no leaks)",
+   "holdout_r2": -0.11727871532216438,
+   "cv_r2": -0.10520500404005002,
+   "oracle_r2": -0.00018747595263857164,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 0,
+   "config": "honest + cv_scores_training_rows",
+   "holdout_r2": -0.05001826280605748,
+   "cv_r2": 0.14517905783277232,
+   "oracle_r2": -0.0014011805516438436,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 1,
+   "config": "honest + cv_scores_training_rows",
+   "holdout_r2": -0.052978555521228765,
+   "cv_r2": 0.13676824522802777,
+   "oracle_r2": -0.0007469810683014,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 2,
+   "config": "honest + cv_scores_training_rows",
+   "holdout_r2": -0.05971289035865479,
+   "cv_r2": 0.06241637520210719,
+   "oracle_r2": -0.000703671806735473,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 3,
+   "config": "honest + cv_scores_training_rows",
+   "holdout_r2": -0.058807507766421185,
+   "cv_r2": 0.1486097194078476,
+   "oracle_r2": -5.828611551184082e-05,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 4,
+   "config": "honest + cv_scores_training_rows",
+   "holdout_r2": -0.11727871532216438,
+   "cv_r2": 0.15362873180287173,
+   "oracle_r2": -0.00018747595263857164,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 0,
+   "config": "honest + feature_selection_on_all_rows",
+   "holdout_r2": -0.1012745146726084,
+   "cv_r2": -0.1460364991745558,
+   "oracle_r2": -0.0014011805516438436,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 1,
+   "config": "honest + feature_selection_on_all_rows",
+   "holdout_r2": -0.058341350638930534,
+   "cv_r2": -0.12071844902853131,
+   "oracle_r2": -0.0007469810683014,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 2,
+   "config": "honest + feature_selection_on_all_rows",
+   "holdout_r2": -0.02860146618126347,
+   "cv_r2": -0.08593281437439507,
+   "oracle_r2": -0.000703671806735473,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 3,
+   "config": "honest + feature_selection_on_all_rows",
+   "holdout_r2": -0.0409205635886869,
+   "cv_r2": -0.11752219268475769,
+   "oracle_r2": -5.828611551184082e-05,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 4,
+   "config": "honest + feature_selection_on_all_rows",
+   "holdout_r2": -0.044183409870210966,
+   "cv_r2": -0.08493038638575254,
+   "oracle_r2": -0.00018747595263857164,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 0,
+   "config": "honest + recent_form_includes_current_ball",
+   "holdout_r2": 0.2351594347087268,
+   "cv_r2": 0.11478195980382086,
+   "oracle_r2": -0.0014011805516438436,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 1,
+   "config": "honest + recent_form_includes_current_ball",
+   "holdout_r2": 0.24998145931101778,
+   "cv_r2": 0.22430590893616592,
+   "oracle_r2": -0.0007469810683014,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 2,
+   "config": "honest + recent_form_includes_current_ball",
+   "holdout_r2": 0.23578212765066675,
+   "cv_r2": 0.18891931229835834,
+   "oracle_r2": -0.000703671806735473,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 3,
+   "config": "honest + recent_form_includes_current_ball",
+   "holdout_r2": 0.2648318984728558,
+   "cv_r2": 0.23753417764997628,
+   "oracle_r2": -5.828611551184082e-05,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 4,
+   "config": "honest + recent_form_includes_current_ball",
+   "holdout_r2": 0.16486496145237095,
+   "cv_r2": 0.19368872054604386,
+   "oracle_r2": -0.00018747595263857164,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 0,
+   "config": "honest + rolling_includes_current_ball",
+   "holdout_r2": -0.10959336064686953,
+   "cv_r2": -0.11517462459598975,
+   "oracle_r2": -0.0014011805516438436,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 1,
+   "config": "honest + rolling_includes_current_ball",
+   "holdout_r2": -0.04238828986216592,
+   "cv_r2": -0.09899859780810294,
+   "oracle_r2": -0.0007469810683014,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 2,
+   "config": "honest + rolling_includes_current_ball",
+   "holdout_r2": -0.04541849774674289,
+   "cv_r2": -0.09738496567430119,
+   "oracle_r2": -0.000703671806735473,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 3,
+   "config": "honest + rolling_includes_current_ball",
+   "holdout_r2": -0.01966786735049686,
+   "cv_r2": -0.07831310907585243,
+   "oracle_r2": -5.828611551184082e-05,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 4,
+   "config": "honest + rolling_includes_current_ball",
+   "holdout_r2": -0.11003826516567283,
+   "cv_r2": -0.10940958542602437,
+   "oracle_r2": -0.00018747595263857164,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 0,
+   "config": "honest + target_encoding_sees_own_runs",
+   "holdout_r2": -0.021797648150108317,
+   "cv_r2": -0.048632287498764984,
+   "oracle_r2": -0.0014011805516438436,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 1,
+   "config": "honest + target_encoding_sees_own_runs",
+   "holdout_r2": -0.0541225410776347,
+   "cv_r2": -0.08415639984787107,
+   "oracle_r2": -0.0007469810683014,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 2,
+   "config": "honest + target_encoding_sees_own_runs",
+   "holdout_r2": -0.03425490652350649,
+   "cv_r2": -0.052889563685666864,
+   "oracle_r2": -0.000703671806735473,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 3,
+   "config": "honest + target_encoding_sees_own_runs",
+   "holdout_r2": -0.046257225464367835,
+   "cv_r2": -0.0516654537149853,
+   "oracle_r2": -5.828611551184082e-05,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 4,
+   "config": "honest + target_encoding_sees_own_runs",
+   "holdout_r2": -0.053203234709740865,
+   "cv_r2": -0.058188145279621926,
+   "oracle_r2": -0.00018747595263857164,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 0,
+   "config": "main.py as written",
+   "holdout_r2": 0.3157623947455993,
+   "cv_r2": 0.5391498032275834,
+   "oracle_r2": -0.0014011805516438436,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 1,
+   "config": "main.py as written",
+   "holdout_r2": 0.29901150114980146,
+   "cv_r2": 0.4784597282375815,
+   "oracle_r2": -0.0007469810683014,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 2,
+   "config": "main.py as written",
+   "holdout_r2": 0.3020085360853113,
+   "cv_r2": 0.468943552783106,
+   "oracle_r2": -0.000703671806735473,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 3,
+   "config": "main.py as written",
+   "holdout_r2": 0.3063319952569703,
+   "cv_r2": 0.512153485008513,
+   "oracle_r2": -5.828611551184082e-05,
+   "n_features": 30
+  },
+  {
+   "world": "noise",
+   "seed": 4,
+   "config": "main.py as written",
+   "holdout_r2": 0.2802338798676346,
+   "cv_r2": 0.42247616388055864,
+   "oracle_r2": -0.00018747595263857164,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 0,
+   "config": "honest (no leaks)",
+   "holdout_r2": 0.1259138394523005,
+   "cv_r2": 0.09687181466374957,
+   "oracle_r2": 0.18980824750190495,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 1,
+   "config": "honest (no leaks)",
+   "holdout_r2": 0.116718417858646,
+   "cv_r2": 0.056323724819776856,
+   "oracle_r2": 0.17530061841141065,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 2,
+   "config": "honest (no leaks)",
+   "holdout_r2": 0.10042356555836052,
+   "cv_r2": 0.026237258028540822,
+   "oracle_r2": 0.1542864025718702,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 3,
+   "config": "honest (no leaks)",
+   "holdout_r2": 0.12407947658069007,
+   "cv_r2": 0.11411141618188574,
+   "oracle_r2": 0.1796704258377102,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 4,
+   "config": "honest (no leaks)",
+   "holdout_r2": 0.15511745986354486,
+   "cv_r2": 0.09263624229776297,
+   "oracle_r2": 0.18997221618477889,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 0,
+   "config": "honest + cv_scores_training_rows",
+   "holdout_r2": 0.1259138394523005,
+   "cv_r2": 0.24717444451652307,
+   "oracle_r2": 0.18980824750190495,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 1,
+   "config": "honest + cv_scores_training_rows",
+   "holdout_r2": 0.116718417858646,
+   "cv_r2": 0.2648719520642982,
+   "oracle_r2": 0.17530061841141065,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 2,
+   "config": "honest + cv_scores_training_rows",
+   "holdout_r2": 0.10042356555836052,
+   "cv_r2": 0.22062908205876658,
+   "oracle_r2": 0.1542864025718702,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 3,
+   "config": "honest + cv_scores_training_rows",
+   "holdout_r2": 0.12407947658069007,
+   "cv_r2": 0.26169666945831443,
+   "oracle_r2": 0.1796704258377102,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 4,
+   "config": "honest + cv_scores_training_rows",
+   "holdout_r2": 0.15511745986354486,
+   "cv_r2": 0.2602470872911174,
+   "oracle_r2": 0.18997221618477889,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 0,
+   "config": "honest + feature_selection_on_all_rows",
+   "holdout_r2": 0.1298552369108681,
+   "cv_r2": 0.09952884420089263,
+   "oracle_r2": 0.18980824750190495,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 1,
+   "config": "honest + feature_selection_on_all_rows",
+   "holdout_r2": 0.10845537879997813,
+   "cv_r2": 0.05373609580616021,
+   "oracle_r2": 0.17530061841141065,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 2,
+   "config": "honest + feature_selection_on_all_rows",
+   "holdout_r2": 0.09675929739496048,
+   "cv_r2": 0.07544881125580705,
+   "oracle_r2": 0.1542864025718702,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 3,
+   "config": "honest + feature_selection_on_all_rows",
+   "holdout_r2": 0.12481203314264899,
+   "cv_r2": 0.13531627174332372,
+   "oracle_r2": 0.1796704258377102,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 4,
+   "config": "honest + feature_selection_on_all_rows",
+   "holdout_r2": 0.15579556046401144,
+   "cv_r2": 0.12251588569495526,
+   "oracle_r2": 0.18997221618477889,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 0,
+   "config": "honest + recent_form_includes_current_ball",
+   "holdout_r2": 0.4362573429449891,
+   "cv_r2": 0.3927606602420736,
+   "oracle_r2": 0.18980824750190495,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 1,
+   "config": "honest + recent_form_includes_current_ball",
+   "holdout_r2": 0.4252179801435044,
+   "cv_r2": 0.36030076664394217,
+   "oracle_r2": 0.17530061841141065,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 2,
+   "config": "honest + recent_form_includes_current_ball",
+   "holdout_r2": 0.37412547422603204,
+   "cv_r2": 0.363207599440761,
+   "oracle_r2": 0.1542864025718702,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 3,
+   "config": "honest + recent_form_includes_current_ball",
+   "holdout_r2": 0.4318092080679844,
+   "cv_r2": 0.40070614976660296,
+   "oracle_r2": 0.1796704258377102,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 4,
+   "config": "honest + recent_form_includes_current_ball",
+   "holdout_r2": 0.44732764942446035,
+   "cv_r2": 0.40378585739143247,
+   "oracle_r2": 0.18997221618477889,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 0,
+   "config": "honest + rolling_includes_current_ball",
+   "holdout_r2": 0.14499153766292383,
+   "cv_r2": 0.07951463402120884,
+   "oracle_r2": 0.18980824750190495,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 1,
+   "config": "honest + rolling_includes_current_ball",
+   "holdout_r2": 0.12516968833909659,
+   "cv_r2": 0.054713421007810424,
+   "oracle_r2": 0.17530061841141065,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 2,
+   "config": "honest + rolling_includes_current_ball",
+   "holdout_r2": 0.0998927509656028,
+   "cv_r2": 0.030187830605346154,
+   "oracle_r2": 0.1542864025718702,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 3,
+   "config": "honest + rolling_includes_current_ball",
+   "holdout_r2": 0.14266909043219655,
+   "cv_r2": 0.1070635477948723,
+   "oracle_r2": 0.1796704258377102,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 4,
+   "config": "honest + rolling_includes_current_ball",
+   "holdout_r2": 0.15183658337331396,
+   "cv_r2": 0.0909333314138983,
+   "oracle_r2": 0.18997221618477889,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 0,
+   "config": "honest + target_encoding_sees_own_runs",
+   "holdout_r2": 0.1521155316034163,
+   "cv_r2": 0.1045161229484628,
+   "oracle_r2": 0.18980824750190495,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 1,
+   "config": "honest + target_encoding_sees_own_runs",
+   "holdout_r2": 0.11088412439484985,
+   "cv_r2": 0.05924405895577149,
+   "oracle_r2": 0.17530061841141065,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 2,
+   "config": "honest + target_encoding_sees_own_runs",
+   "holdout_r2": 0.10235123115556644,
+   "cv_r2": 0.065733876778439,
+   "oracle_r2": 0.1542864025718702,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 3,
+   "config": "honest + target_encoding_sees_own_runs",
+   "holdout_r2": 0.11908442008306297,
+   "cv_r2": 0.12007542430730658,
+   "oracle_r2": 0.1796704258377102,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 4,
+   "config": "honest + target_encoding_sees_own_runs",
+   "holdout_r2": 0.14948133280756426,
+   "cv_r2": 0.10429156641962167,
+   "oracle_r2": 0.18997221618477889,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 0,
+   "config": "main.py as written",
+   "holdout_r2": 0.44617699451879433,
+   "cv_r2": 0.5991943487865357,
+   "oracle_r2": 0.18980824750190495,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 1,
+   "config": "main.py as written",
+   "holdout_r2": 0.42814900912635967,
+   "cv_r2": 0.5686398225123036,
+   "oracle_r2": 0.17530061841141065,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 2,
+   "config": "main.py as written",
+   "holdout_r2": 0.3905099305842822,
+   "cv_r2": 0.6073791790805481,
+   "oracle_r2": 0.1542864025718702,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 3,
+   "config": "main.py as written",
+   "holdout_r2": 0.4414726673042405,
+   "cv_r2": 0.5783932264444133,
+   "oracle_r2": 0.1796704258377102,
+   "n_features": 30
+  },
+  {
+   "world": "signal",
+   "seed": 4,
+   "config": "main.py as written",
+   "holdout_r2": 0.44658883546876127,
+   "cv_r2": 0.5931567002057875,
+   "oracle_r2": 0.18997221618477889,
+   "n_features": 30
+  }
+ ],
+ "probe": {
+  "main.py as written": {
+   "runs": {
+    "striker_recent_avg_runs_3": 10,
+    "striker_encoded": 10,
+    "non_striker_encoded": 10,
+    "bowler_encoded": 10,
+    "batting_team_encoded": 10,
+    "bowling_team_encoded": 10
+   },
+   "player_out": {
+    "player_out_rolling_avg_5": 10
+   }
+  },
+  "honest (no leaks)": {
+   "runs": {},
+   "player_out": {}
+  }
+ }
+}
