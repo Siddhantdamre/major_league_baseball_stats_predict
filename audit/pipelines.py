@@ -101,7 +101,7 @@ def select_features(feat, cols, rows, n_features=30, exact_sklearn=False):
 
     The default path computes the same thing from one precomputed Gram matrix
     (minimum-norm least squares, like LinearRegression on rank-deficient
-    one-hot columns), about 50x faster. tests/test_audit.py checks it selects
+    one-hot columns), about 10x faster here. tests/test_audit.py checks it selects
     exactly the same columns as sklearn's RFE.
     """
     X = feat.loc[rows, cols].to_numpy(float)
