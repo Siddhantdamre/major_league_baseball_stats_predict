@@ -13,13 +13,44 @@ Mean over 5 seeds; ranges are in `audit/results.md`.
 
 ```bash
 pip install -r requirements.txt
-python -m pytest -q tests                     # 7 tests (~2 min)
+python -m pytest -q tests                     # 10 tests (~3 min)
 python audit/audit.py --seeds 1 --workers 4   # one-seed audit table (~5 min)
 python audit/audit.py                         # the full table below (~40 min on 7 workers)
 ```
 
 `main.py` itself still needs a `cricket_data.csv` that was never committed. `audit/simulate.py`
 generates the same columns from a known model, which is what makes the "best possible R²" computable.
+
+## Check your own model for leakage
+
+`leakcheck.py` runs the two tests that found these leaks on **your** data and **your** feature code.
+No model of yours is needed; a hold-out score is not used, because it cannot see leakage.
+
+```bash
+python leakcheck.py balls.csv --target "runs_off_bat + extras" --order match_id,innings,ball \
+    --features my_features:build --group match_id
+```
+
+`my_features:build` is your function: raw rows in time order in, one feature row per input row out.
+
+1. **Change one answer, see what moves.** One row's outcome is changed and your features are rebuilt.
+   A feature of that row, or of any earlier row, that moves is reading the answer or the future.
+2. **Shuffle the answers.** Outcomes are shuffled within each match and a quick model is trained on the
+   first 80% of rows and scored on the rest. With no information left, the honest score is about 0.
+
+Exit code 1 on a leak, so it can gate CI. Without `--features` it checks a finished feature table for
+columns that give the answer away, names that suggest after-the-event data, and duplicate rows.
+
+**On real data.** Cricsheet's IPL ball-by-ball file (cricsheet.org, ODC-By; not stored here), first
+40,000 balls, with the two feature sets in [`examples/cricsheet_features.py`](examples/cricsheet_features.py):
+
+| Feature code | Columns that moved | R² with real runs | R² with shuffled runs | Verdict |
+|---|---|---|---|---|
+| `leaky` (main.py's mistakes: windows and encodings include the current ball) | 6 of 11 | **0.219** | **0.19** | leak |
+| `honest` (only earlier balls) | none | 0.017 | -0.001 to -0.004 | no leak found |
+
+Almost all of the leaky pipeline's 0.22 survives shuffling the answers: it is the answer leaking back in.
+Predicting the runs of the next ball in real T20 cricket is hard, and an honest R² near 0.02 says so.
 
 ## Why a known-answer simulator
 
@@ -70,9 +101,9 @@ past-only (expanding) encoder with main.py's smoothing.
 
 ## Limitations
 
-- **Simulated data only.** The simulator is my construction (T20 format, 8 teams, a softmax outcome
-  model). It shows the pipeline's leaks and their size on data with a known answer; it says nothing
-  about how well any model predicts real cricket. Real ball-by-ball data (e.g. Cricsheet) is the next step.
+- **The audit table uses simulated data.** The simulator is my construction (T20 format, 8 teams, a softmax
+  outcome model); it is what makes a "best possible R²" computable. The real-data check above uses
+  Cricsheet IPL data with my own feature sets, not main.py's (its columns, such as shot type, are not in Cricsheet).
 - `shot_type` is drawn independently of runs. On real data it is recorded *during* the ball, so whether
   it may be a feature depends on when the prediction is made.
 - The honest model scores below 0 on pure noise (-0.07): 500 trees overfit noise. That is a property
